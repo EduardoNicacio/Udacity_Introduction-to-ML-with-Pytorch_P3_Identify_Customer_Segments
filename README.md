@@ -1,5 +1,10 @@
 # Identify Customer Segments
 
+```md
+# Author: Eduardo Nicacio
+# Date: Dec. 13th, 2026
+```
+
 > An unsupervised learning pipeline that clusters German demographic data to identify which population segments over-index in a mail-order customer base — built for Bertelsmann Arvato Analytics using real-world proprietary data. The segments below are audience *hypotheses* to validate against campaign response data.
 
 **Verdict: cluster 3 is the promising audience hypothesis.** It represents only **6.8% of the general population** yet accounts for **24.8% of all customers** — a 3.67× lift. The under-represented clusters 5, 1, 4 and 8 (ratios 0.09–0.19) are lower-priority hypotheses: together ~33.7% of the population but only ~4.1% of customers. A fourth group also sits above the line — the set-aside high-missingness stratum (label −1: 11.1% of population vs. 26.5% of customers, ratio 2.39) — but it is a data-completeness finding, not a demographic segment. All shares are computed over the full datasets (891,221 and 191,652 rows) and each proportion column sums to 1.0.
